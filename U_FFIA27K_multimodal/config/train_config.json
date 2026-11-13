@@ -22,8 +22,8 @@
   },
   "loss": {
     "loss_type": "pairwise_tournament",
-    "weight_act": 0.5,
-    "weight_pairwise": 0.5,
+    "weight_act": 0.0,
+    "weight_pairwise": 0.0,
     "weight_ce": 1.0,
     "aux_loss_weight": 0.3
   },
@@ -37,8 +37,8 @@
     ],
     "video_drop_path": 0.1,
     "tie_breakers": {
-      "enable_b12": true,
-      "enable_b23": true,
+      "enable_b12": false,
+      "enable_b23": false,
       "enable_b13": false
     },
     "tournament": {
@@ -72,7 +72,7 @@
     "save_results": true,
     "include_video": true,
     "split_strategy": "random_sample",
-    "evaluation_mode": "cross_validation",
+    "evaluation_mode": "holdout",
     "num_folds": 5,
     "fold_index": null,
     "cv_val_ratio": 0.2
